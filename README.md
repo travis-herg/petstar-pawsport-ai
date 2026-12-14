@@ -30,7 +30,11 @@ Blueprint Source: [`https://www.madethis.com/business/petstar-hp5`](https://www.
 ## Quick Start (Live AI Server on Port 8096)
 
 ```bash
-/Users/haze/.gemini/antigravity/scratch/gemini-live-voice-agent/.venv/bin/python /Users/haze/.gemini/antigravity/scratch/petstar/server.py
+python3 server.py
+python3 scripts/create_github_org_repo.py \
+  --org YOUR_ORG_NAME \
+  --name petstar-pawsport-ai \
+  --fallback-user
 ```
 
 Then open:
