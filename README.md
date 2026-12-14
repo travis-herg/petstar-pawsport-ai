@@ -54,3 +54,9 @@ Then open:
   --name petstar-pawsport-ai \
   --fallback-user
 ```
+---
+
+## Author
+
+**Travis Hergenreder** — Recruiting Operations & Talent Acquisition Specialist  
+Denver, CO | [linkedin.com/in/travisherg](https://www.linkedin.com/in/travisherg) | travisherg@gmail.com
