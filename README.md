@@ -31,10 +31,6 @@ Blueprint Source: [`https://www.madethis.com/business/petstar-hp5`](https://www.
 
 ```bash
 python3 server.py
-python3 scripts/create_github_org_repo.py \
-  --org YOUR_ORG_NAME \
-  --name petstar-pawsport-ai \
-  --fallback-user
 ```
 
 Then open:
@@ -48,12 +44,12 @@ Then open:
 ## Create GitHub Organization Repository (`apiVersion=2026-03-10`)
 
 ```bash
-/Users/haze/.gemini/antigravity/scratch/gemini-live-voice-agent/.venv/bin/python \
-  /Users/haze/.gemini/antigravity/scratch/petstar/scripts/create_github_org_repo.py \
+python3 scripts/create_github_org_repo.py \
   --org YOUR_ORG_NAME \
   --name petstar-pawsport-ai \
   --fallback-user
 ```
+
 ---
 
 ## Author
